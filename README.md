@@ -1,6 +1,6 @@
-# memory_cache
+# memory-cache
 
-[![CI](https://github.com/iavianm/memory_cache/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iavianm/memory_cache/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/iavianm/memory-cache/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iavianm/memory-cache/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [English](#english) | [Русский](#русский)
 
@@ -19,7 +19,7 @@ cleanup of expired entries.
 ### Installation
 
 ```bash
-go get github.com/iavianm/memory_cache
+go get github.com/iavianm/memory-cache
 ```
 
 ### API
@@ -50,7 +50,7 @@ import (
 	"fmt"
 	"time"
 
-	memorycache "github.com/iavianm/memory_cache"
+	memorycache "github.com/iavianm/memory-cache"
 )
 
 func main() {
@@ -112,7 +112,7 @@ Go 1.26.4 or newer.
 ### Установка
 
 ```bash
-go get github.com/iavianm/memory_cache
+go get github.com/iavianm/memory-cache
 ```
 
 ### API
@@ -143,7 +143,7 @@ import (
 	"fmt"
 	"time"
 
-	memorycache "github.com/iavianm/memory_cache"
+	memorycache "github.com/iavianm/memory-cache"
 )
 
 func main() {
